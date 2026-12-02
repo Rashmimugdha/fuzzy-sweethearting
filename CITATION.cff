@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Fuzzy Ontology-Driven Sweethearting Detection"
+type: software
+license: MIT
+repository-code: "https://github.com/Rashmimugdha/fuzzy-sweethearting"
+authors:
+  - family-names: "S R"
+    given-names: "Rashmi"
+    affiliation: "Dayananda Sagar College of Engineering"
+  - family-names: "Rangarajan"
+    given-names: "Krishnan"
+    affiliation: "Dayananda Sagar College of Engineering"
+  - family-names: "Jayaram"
+    given-names: "Samyak"
+    affiliation: "Dayananda Sagar College of Engineering"
+preferred-citation:
+  type: article
+  title: "A Fuzzy Ontology-Driven Inference Framework for Graded Sweethearting Detection from Retail Point-of-Sale Transaction Logs"
+  year: 2026
+  authors:
+    - family-names: "S R"
+      given-names: "Rashmi"
+    - family-names: "Rangarajan"
+      given-names: "Krishnan"
+    - family-names: "Jayaram"
+      given-names: "Samyak"
