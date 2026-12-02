@@ -1,8 +1,8 @@
 # Fuzzy Ontology-Driven Sweethearting Detection
 
-Code and ontology for the paper:
+Code and fuzzy OWL 2 ontology for graded sweethearting detection from retail point-of-sale transaction logs.
 
-> Rashmi S R, Krishnan Rangarajan and Samyak Jayaram. *A Fuzzy Ontology-Driven Inference Framework for Graded Sweethearting Detection from Retail Point-of-Sale Transaction Logs.* (under review, 2026)
+[Open in Colab badge]
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rashmimugdha/fuzzy-sweethearting/blob/main/notebooks/fuzzy_sweethearting.ipynb)
 
